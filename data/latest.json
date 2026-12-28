@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:44:39-05:00",
+  "generated_at": "2026-12-28T06:18:02-05:00",
   "instruments": {
     "ES": {
       "call_wall": 8063.3,
@@ -9,17 +9,17 @@
       "large_gamma_4": 7563.3,
       "put_wall": 7063.3,
       "vol_trigger": null,
-      "zero_gamma": 7445.3
+      "zero_gamma": 7406.3
     },
     "ES_0DTE": {
-      "call_wall": 7513.3,
+      "call_wall": 7454.6,
       "large_gamma_1": 7513.3,
       "large_gamma_2": 7488.3,
       "large_gamma_3": 7493.3,
       "large_gamma_4": 7463.3,
-      "put_wall": 6863.3,
+      "put_wall": 7449.6,
       "vol_trigger": null,
-      "zero_gamma": 7381.3
+      "zero_gamma": 7436.6
     },
     "GC": {
       "call_wall": null,
@@ -32,27 +32,27 @@
       "zero_gamma": null
     },
     "NQ": {
-      "call_wall": 28744.0,
+      "call_wall": 27598.0,
       "large_gamma_1": 27869.0,
       "large_gamma_2": 28269.0,
       "large_gamma_3": 27269.0,
       "large_gamma_4": 28769.0,
-      "put_wall": 25269.0,
+      "put_wall": 27998.0,
       "vol_trigger": null,
-      "zero_gamma": 27625.0
+      "zero_gamma": 27300.1
     },
     "NQ_0DTE": {
-      "call_wall": 28369.0,
+      "call_wall": 27898.0,
       "large_gamma_1": 28169.0,
       "large_gamma_2": 28269.0,
       "large_gamma_3": 28219.0,
       "large_gamma_4": 28244.0,
-      "put_wall": 26869.0,
+      "put_wall": 27998.0,
       "vol_trigger": null,
-      "zero_gamma": 27919.0
+      "zero_gamma": 27728.5
     }
   },
-  "pipeline": "v2.1+0dte-test-2026-12-28",
+  "pipeline": "v2.1+dashboard",
   "schema_version": 1,
-  "session_date": "2026-12-24"
+  "session_date": "2026-12-28"
 }
