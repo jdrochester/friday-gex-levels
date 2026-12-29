@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-29T11:00:25-05:00",
+  "generated_at": "2026-12-29T12:00:26-05:00",
   "instruments": {
     "ES": {
-      "call_wall": 8060.8,
-      "large_gamma_1": 7060.8,
-      "large_gamma_2": 8060.8,
-      "large_gamma_3": 7460.8,
-      "large_gamma_4": 7510.8,
-      "put_wall": 7060.8,
+      "call_wall": 8061.4,
+      "large_gamma_1": 7061.4,
+      "large_gamma_2": 8061.4,
+      "large_gamma_3": 7461.4,
+      "large_gamma_4": 7511.4,
+      "put_wall": 7061.4,
       "vol_trigger": null,
-      "zero_gamma": 7451.4
+      "zero_gamma": 7452.6
     },
     "ES_0DTE": {
-      "call_wall": 7460.8,
-      "large_gamma_1": 7460.8,
-      "large_gamma_2": 7510.8,
-      "large_gamma_3": 7480.8,
-      "large_gamma_4": 7475.8,
-      "put_wall": 7460.8,
+      "call_wall": 7461.4,
+      "large_gamma_1": 7461.4,
+      "large_gamma_2": 7511.4,
+      "large_gamma_3": 7481.4,
+      "large_gamma_4": 7476.4,
+      "put_wall": 7461.4,
       "vol_trigger": null,
-      "zero_gamma": 7461.0
+      "zero_gamma": 7463.1
     },
     "GC": {
       "call_wall": null,
@@ -32,24 +32,24 @@
       "zero_gamma": null
     },
     "NQ": {
-      "call_wall": 27865.3,
-      "large_gamma_1": 27865.3,
-      "large_gamma_2": 28265.3,
-      "large_gamma_3": 27265.3,
-      "large_gamma_4": 28065.3,
-      "put_wall": 27265.3,
+      "call_wall": 27865.4,
+      "large_gamma_1": 27865.4,
+      "large_gamma_2": 28265.4,
+      "large_gamma_3": 27265.4,
+      "large_gamma_4": 28065.4,
+      "put_wall": 27265.4,
       "vol_trigger": null,
-      "zero_gamma": 27617.8
+      "zero_gamma": 27609.9
     },
     "NQ_0DTE": {
-      "call_wall": 28275.3,
-      "large_gamma_1": 28275.3,
-      "large_gamma_2": 28395.3,
-      "large_gamma_3": 28365.3,
-      "large_gamma_4": 28165.3,
-      "put_wall": 28065.3,
+      "call_wall": 28275.4,
+      "large_gamma_1": 28275.4,
+      "large_gamma_2": 28395.4,
+      "large_gamma_3": 28365.4,
+      "large_gamma_4": 28165.4,
+      "put_wall": 28065.4,
       "vol_trigger": null,
-      "zero_gamma": 27986.2
+      "zero_gamma": 27972.2
     }
   },
   "pipeline": "v2.1+dashboard",
